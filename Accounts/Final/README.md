@@ -21,9 +21,8 @@ The OceanBridge logo was also placed at the top to maintain the website's brandi
 
 Overall, the updated design makes the login page more professional and visually appealing while keeping the user experience simple.
 
-### Final Login Page
 
-(Login.png)
+![Final Login Page](Login.png)
 
 
 
