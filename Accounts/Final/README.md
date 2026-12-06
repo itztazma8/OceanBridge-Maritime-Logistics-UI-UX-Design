@@ -7,6 +7,8 @@ For account creation, one needs to register the first account as a manager. The 
 The design was simplified to make it more professional and easier on the eye. The selection of the image was done appropriately so that the color scheme combines well in the overall layout.
 Additionally, the space was used effectively so that two separate pages are not needed for signing up. 
 
+<img width="1440" height="1024" alt="Desktop - 5" src="https://github.com/user-attachments/assets/3a1447e3-1615-465d-b887-cc68d69aac19" />
+
 ## Login Page
 
 The initial login page had a plain background, which made the overall design look quite empty. To improve this, a cargo ship background image was added to better represent the maritime logistics theme of OceanBridge.
@@ -23,8 +25,5 @@ Overall, the updated design makes the login page more professional and visually 
 
 ![Final Login Page](Login.png)
 
-### Initial Login Page
 
-![Initial Login Page](../Initial/Log%20In.png)
 
-<img width="1440" height="1024" alt="Desktop - 5" src="https://github.com/user-attachments/assets/3a1447e3-1615-465d-b887-cc68d69aac19" />
